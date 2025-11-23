@@ -1,0 +1,129 @@
+:root{
+    --bg: #f6f9fc;
+    --card: #ffffff;
+    --muted: #6c757d;
+    --primary: #0066ff;
+    --accent: #00b4d8;
+    --glass: rgba(255,255,255,0.6);
+}
+
+body.theme-dark{
+    --bg: #0f1724;
+    --card: #0b1220;
+    --muted: #9aa4b2;
+    --primary: #60a5fa;
+    --accent: #2dd4bf;
+    --glass: rgba(255,255,255,0.04);
+}
+
+html,body{
+    height:100%;
+    background: linear-gradient(180deg, var(--bg), rgba(0,0,0,0));
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    color: #0b1220;
+}
+
+.brand-title{
+    font-weight:600;
+    color:var(--primary);
+}
+
+#current-user{
+    font-weight:500;
+    color:var(--muted);
+}
+
+.header-bar{
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    margin-bottom: 24px;
+}
+
+.search-wrap .form-control{
+    min-width:260px;
+    border-radius: 999px;
+    border-right:0;
+}
+.search-wrap .input-group-text{
+    border-left:0;
+    background:transparent;
+}
+
+.form-card{
+    border-radius: 12px;
+    background: linear-gradient(180deg, var(--card), rgba(255,255,255,0.95));
+    box-shadow: 0 6px 24px rgba(12, 30, 74, 0.08);
+}
+
+.note-card{
+    transition: transform 0.18s cubic-bezier(.2,.9,.2,1), box-shadow 0.18s;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.note-card .card-body{
+    padding: 1rem;
+}
+.note-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(2,6,23,0.08);
+}
+
+.note-image-preview{
+    height:140px;
+    object-fit:cover;
+    width:100%;
+    display:block;
+    border-bottom-left-radius:0;
+    border-bottom-right-radius:0;
+}
+
+.card-footer{
+    background: transparent;
+    border-top: 1px solid rgba(0,0,0,0.04);
+}
+
+.fab{
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 22px rgba(2,6,23,0.14);
+}
+
+
+.btn-ghost{
+    background: transparent;
+    border: none;
+    padding: 0.25rem 0.5rem;
+    color: inherit;
+}
+
+
+#message{
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 18px;
+    z-index: 1050;
+    display: none;
+    max-width: 90%;
+}
+
+#auth-banner{
+    border-radius: 10px;
+}
+
+
+@media (max-width: 767px){
+    .search-wrap .form-control{ min-width: 120px; }
+}
+
+
+.text-secondary{ color: var(--muted) !important; }
